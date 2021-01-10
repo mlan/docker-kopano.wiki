@@ -1,0 +1,1 @@
+Topics concerning the Kopano WebApp components and not immediately related with the `mlan/kopano` container can be posted here.
